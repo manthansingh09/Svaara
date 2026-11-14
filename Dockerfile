@@ -17,7 +17,7 @@ RUN (python3 -m pip --version >/dev/null 2>&1 || python3 -m ensurepip) \
 COPY svaara ./svaara
 COPY migrations ./migrations
 COPY alembic.ini gunicorn.conf.py docker-entrypoint.sh ./
-
+RUN sed -i 's/\r$//' docker-entrypoint.sh && chmod 755 docker-entrypoint.sh
 RUN useradd --system --uid 10001 --home /app svaara \
  && mkdir -p /tmp && chmod 1777 /tmp \
  && mkdir -p /app/data && chown -R svaara /app/data /app/svaara/static
@@ -30,5 +30,5 @@ EXPOSE 8000
 HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 \
   CMD python3 -c "import urllib.request,os;urllib.request.urlopen(f'http://127.0.0.1:{os.environ.get(\"PORT\",\"8000\")}/healthz',timeout=4)"
 
-ENTRYPOINT ["./docker-entrypoint.sh"]
+ENTRYPOINT ["/bin/sh", "./docker-entrypoint.sh"]
 CMD ["python3", "-m", "gunicorn", "svaara.main:app", "-c", "gunicorn.conf.py"]
