@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Svaara: a two-minute voice check, reviewed by your clinician</title>
+<meta name="description" content="Svaara by Quiet Gesture listens for voice patterns linked to anaemia, breathing, voice, mood and anxiety, so clinics can notice change sooner. A screening aid with a clinician always in the loop.">
+<meta name="theme-color" content="#0e6b62">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/static/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body class="landing">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Svaara home"><img src="/static/img/icon.svg" alt=""> Svaara</a>
+    <span class="spacer"></span>
+    <nav class="topnav" aria-label="Main">
+      <a class="hide-sm" href="#how">How it works</a>
+      <a class="hide-sm" href="#clinics">For clinics</a>
+      <a class="btn secondary small" href="/portal">Clinician sign-in</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Svaara by Quiet Gesture</p>
+        <h1 id="hero-title">A two-minute voice check, reviewed by your clinician</h1>
+        <p class="hero-lead">Svaara listens for voice patterns linked to anaemia, breathing problems, voice disorders, low mood and anxiety, so clinics can notice change sooner. It supports clinical judgement. It never replaces it.</p>
+        <div class="row cta">
+          <a class="btn btn-lg" href="/screen">Start my voice check</a>
+          <a class="btn secondary btn-lg" href="#how">See how it works</a>
+        </div>
+        <p class="hero-note">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+          Works in the browser on any phone. You need the code from your clinic.
+        </p>
+      </div>
+      <div class="hero-visual" role="img" aria-label="Illustration of a Svaara result screen with fictional sample data: recording quality good, anaemia low, mood worth a closer look, clinician review pending.">
+        <div class="row"><strong class="grow">Voice check</strong><span class="chip">Sample data</span></div>
+        <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="mini"><span>Recording quality</span><span class="pill lvl-low">Good</span></div>
+        <div class="mini"><span>Anaemia</span><span class="pill lvl-low">Low</span></div>
+        <div class="mini"><span>Mood</span><span class="pill lvl-moderate">Closer look</span></div>
+        <div class="mini"><span>Clinician review</span><span class="status-tag status-new">Pending</span></div>
+        <p class="caption">Illustration only. Fictional data, not a real patient.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- benefits -->
+  <section aria-labelledby="care-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Care that starts with listening</p>
+        <h2 id="care-title">Simple for patients, useful for the people who care for them</h2>
+      </div>
+      <div class="grid grid-3">
+        <article class="card pillar">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div>
+          <h3>Two minutes, any phone</h3>
+          <p>Hold a steady "aaa", read a short passage and answer four optional questions. Available in English and Hindi, with a larger-text option.</p>
+        </article>
+        <article class="card pillar">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 11l2 2 4-4"/></svg></div>
+          <h3>A clinician stays in the loop</h3>
+          <p>Every result goes to the patient's own clinician, who reviews it and decides what, if anything, happens next.</p>
+        </article>
+        <article class="card pillar">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+          <h3>Private by design</h3>
+          <p>Patients use a clinic code instead of their name. Voice analysis runs on Svaara's own servers, with no third-party AI services.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- how it works -->
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-title">From a short recording to a considered follow-up</h2>
+        <p>Svaara looks for change over time, not a single number. A clinician reviews every result.</p>
+      </div>
+      <ol class="steps-list">
+        <li><span class="n">01</span><h3>Voice assessment</h3><p>The patient records a steady "aaa" and a short reading using the code from their clinic.</p></li>
+        <li><span class="n">02</span><h3>Personal baseline</h3><p>After three checks, Svaara learns what is typical for that person, so a change from their own normal stands out.</p></li>
+        <li><span class="n">03</span><h3>Ongoing monitoring</h3><p>Each check measures 34 voice features and estimates five risk areas, showing the measurements behind every estimate.</p></li>
+        <li><span class="n">04</span><h3>Clinician-led follow-up</h3><p>The clinician reviews flagged checks, adds lab results and records the decision, such as follow-up or referral.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- scope & limits -->
+  <section aria-labelledby="scope-title">
+    <div class="wrap grid grid-2">
+      <div>
+        <p class="eyebrow">What Svaara looks for</p>
+        <h2 id="scope-title">Five areas where the voice can change early</h2>
+        <p class="muted">Svaara flags voice patterns associated with these areas. A flag means "worth a closer look". It is not a diagnosis.</p>
+        <ul class="areas">
+          <li>Anaemia</li><li>Breathing</li><li>Voice disorders</li><li>Low mood</li><li>Anxiety</li>
+        </ul>
+      </div>
+      <div class="card is-isnt">
+        <div class="yes">
+          <h3>Svaara is</h3>
+          <ul>
+            <li>A screening aid for clinics and care teams</li>
+            <li>Transparent: every estimate lists its reasons</li>
+            <li>Consent-first, every time</li>
+            <li>Built to follow change over time</li>
+          </ul>
+        </div>
+        <div class="no">
+          <h3>Svaara is not</h3>
+          <ul>
+            <li>A diagnosis or treatment</li>
+            <li>A replacement for a doctor, nurse or caregiver</li>
+            <li>An emergency service. Call 112</li>
+            <li>A reason to wait if you feel unwell</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- audiences -->
+  <section aria-labelledby="who-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Choose your path</p>
+        <h2 id="who-title">Each person gets a view made for them</h2>
+      </div>
+      <div class="grid grid-3">
+        <a class="card audience" href="/screen">
+          <h3>I'm a patient</h3>
+          <p class="muted">Take the voice check with the code your clinic gave you. It takes about two minutes.</p>
+          <span class="go">Start my voice check <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="card audience" href="/portal">
+          <h3>I'm a clinician</h3>
+          <p class="muted">See who needs attention first, review results with their reasons, and record your decision.</p>
+          <span class="go">Sign in to the portal <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="card audience" href="/api/docs">
+          <h3>I'm a developer</h3>
+          <p class="muted">One API call for the patient app, plus a Swift package that records and checks audio on the iPhone.</p>
+          <span class="go">Read the API docs <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- conversion -->
+  <section id="clinics" aria-labelledby="clinics-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="clinics-title">Bring Svaara to your clinic</h2>
+          <p>Svaara is preparing for clinical pilots. If you run a clinic or a community health programme, we would like to hear from you.</p>
+        </div>
+        <div class="row">
+          <a class="btn btn-lg" href="https://www.quietgesture.com/contact" rel="noopener">Request information</a>
+          <a class="btn secondary btn-lg" href="https://www.quietgesture.com/about" rel="noopener">About Quiet Gesture</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap row">
+    <div>
+      <p><strong>Svaara</strong> is built by <a href="https://www.quietgesture.com/" rel="noopener">Quiet Gesture</a>, incubated at Nirmaan, IIT Madras.</p>
+      <p class="small">Svaara is a screening aid and does not diagnose disease. In an emergency, call 112.</p>
+    </div>
+    <nav class="row small" aria-label="Footer">
+      <a href="/screen">Voice check</a>
+      <a href="/portal">Clinician portal</a>
+      <a href="/api/docs">API documentation</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

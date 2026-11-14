@@ -1,0 +1,8 @@
+/* Print: clinician printouts of a voice check */
+.topbar, button, select, textarea, .back, .skip-link, .toast-region, #view-screening > a { display: none !important; }
+body { background: #fff; color: #000; font-size: 11pt; }
+.card { box-shadow: none; border: 1px solid #bbb; break-inside: avoid; }
+.two-col, .grid-2 { grid-template-columns: 1fr 1fr; }
+.sticky-col { position: static; }
+.source { border-color: #555; color: #333; }
+a { color: #000; text-decoration: none; }

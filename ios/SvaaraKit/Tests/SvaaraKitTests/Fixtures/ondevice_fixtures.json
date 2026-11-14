@@ -1,0 +1,219 @@
+{
+  "generated_by": "tests/test_ondevice.py",
+  "feature_names": [
+    "duration_s",
+    "level_db",
+    "dynamic_range_db",
+    "clip_ratio",
+    "voiced_fraction",
+    "is_vowel"
+  ],
+  "tolerance": {
+    "duration_s": 1e-06,
+    "level_db": 0.05,
+    "dynamic_range_db": 0.1,
+    "clip_ratio": 0.0001,
+    "voiced_fraction": 0.02,
+    "is_vowel": 0
+  },
+  "cases": [
+    {
+      "recipe": {
+        "name": "steady_vowel",
+        "task": "vowel",
+        "seconds": 3.0,
+        "f0": 150,
+        "amp": 0.3
+      },
+      "expected": {
+        "duration_s": 3.0,
+        "level_db": -16.94203,
+        "dynamic_range_db": 0.431238,
+        "clip_ratio": 0.0,
+        "voiced_fraction": 1.0,
+        "is_vowel": 1.0
+      },
+      "rule_issues": []
+    },
+    {
+      "recipe": {
+        "name": "low_male_vowel",
+        "task": "vowel",
+        "seconds": 3.0,
+        "f0": 90,
+        "amp": 0.3
+      },
+      "expected": {
+        "duration_s": 3.0,
+        "level_db": -16.784699,
+        "dynamic_range_db": 0.80156,
+        "clip_ratio": 0.0,
+        "voiced_fraction": 1.0,
+        "is_vowel": 1.0
+      },
+      "rule_issues": []
+    },
+    {
+      "recipe": {
+        "name": "high_vowel",
+        "task": "vowel",
+        "seconds": 3.0,
+        "f0": 320,
+        "amp": 0.3
+      },
+      "expected": {
+        "duration_s": 3.0,
+        "level_db": -17.147643,
+        "dynamic_range_db": 0.0,
+        "clip_ratio": 0.0,
+        "voiced_fraction": 1.0,
+        "is_vowel": 1.0
+      },
+      "rule_issues": []
+    },
+    {
+      "recipe": {
+        "name": "quiet_vowel",
+        "task": "vowel",
+        "seconds": 3.0,
+        "f0": 150,
+        "amp": 0.003
+      },
+      "expected": {
+        "duration_s": 3.0,
+        "level_db": -56.941815,
+        "dynamic_range_db": 0.431215,
+        "clip_ratio": 0.0,
+        "voiced_fraction": 1.0,
+        "is_vowel": 1.0
+      },
+      "rule_issues": [
+        "too_quiet"
+      ]
+    },
+    {
+      "recipe": {
+        "name": "clipped_vowel",
+        "task": "vowel",
+        "seconds": 3.0,
+        "f0": 150,
+        "amp": 3.0
+      },
+      "expected": {
+        "duration_s": 3.0,
+        "level_db": -1.56891,
+        "dynamic_range_db": 0.191298,
+        "clip_ratio": 0.49375,
+        "voiced_fraction": 1.0,
+        "is_vowel": 1.0
+      },
+      "rule_issues": [
+        "too_loud"
+      ]
+    },
+    {
+      "recipe": {
+        "name": "short_vowel",
+        "task": "vowel",
+        "seconds": 0.6,
+        "f0": 150,
+        "amp": 0.3
+      },
+      "expected": {
+        "duration_s": 0.6,
+        "level_db": -16.94203,
+        "dynamic_range_db": 0.431238,
+        "clip_ratio": 0.0,
+        "voiced_fraction": 1.0,
+        "is_vowel": 1.0
+      },
+      "rule_issues": [
+        "too_short"
+      ]
+    },
+    {
+      "recipe": {
+        "name": "noise_only",
+        "task": "vowel",
+        "seconds": 3.0,
+        "f0": 0,
+        "amp": 0.0,
+        "noise": 0.1
+      },
+      "expected": {
+        "duration_s": 3.0,
+        "level_db": -24.495243,
+        "dynamic_range_db": 0.507255,
+        "clip_ratio": 0.0,
+        "voiced_fraction": 0.0,
+        "is_vowel": 1.0
+      },
+      "rule_issues": [
+        "no_voice"
+      ]
+    },
+    {
+      "recipe": {
+        "name": "noisy_vowel",
+        "task": "vowel",
+        "seconds": 3.0,
+        "f0": 150,
+        "amp": 0.3,
+        "noise": 0.1
+      },
+      "expected": {
+        "duration_s": 3.0,
+        "level_db": -16.07323,
+        "dynamic_range_db": 0.707927,
+        "clip_ratio": 0.0,
+        "voiced_fraction": 1.0,
+        "is_vowel": 1.0
+      },
+      "rule_issues": []
+    },
+    {
+      "recipe": {
+        "name": "gated_speech",
+        "task": "speech",
+        "seconds": 8.0,
+        "f0": 140,
+        "amp": 0.3,
+        "noise": 0.001,
+        "gate_on": 0.25,
+        "gate_off": 0.15
+      },
+      "expected": {
+        "duration_s": 8.0,
+        "level_db": -16.74197,
+        "dynamic_range_db": 48.120145,
+        "clip_ratio": 0.0,
+        "voiced_fraction": 0.649937,
+        "is_vowel": 0.0
+      },
+      "rule_issues": []
+    },
+    {
+      "recipe": {
+        "name": "tiny",
+        "task": "speech",
+        "seconds": 0.0125,
+        "f0": 150,
+        "amp": 0.3
+      },
+      "expected": {
+        "duration_s": 0.0125,
+        "level_db": -100.0,
+        "dynamic_range_db": 0.0,
+        "clip_ratio": 0.0,
+        "voiced_fraction": 0.0,
+        "is_vowel": 0.0
+      },
+      "rule_issues": [
+        "too_short",
+        "too_quiet",
+        "noisy",
+        "no_voice"
+      ]
+    }
+  ]
+}

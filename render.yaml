@@ -1,0 +1,27 @@
+# One-click deploy on Render: New > Blueprint > point at this repo.
+services:
+  - type: web
+    name: svaara
+    runtime: docker
+    plan: starter
+    healthCheckPath: /healthz
+    envVars:
+      - key: SVAARA_ENV
+        value: production
+      - key: SVAARA_SECRET_KEY
+        generateValue: true
+      - key: SVAARA_DATABASE_URL
+        fromDatabase:
+          name: svaara-db
+          property: connectionString
+      - key: SVAARA_ADMIN_EMAIL
+        sync: false
+      - key: SVAARA_ADMIN_PASSWORD
+        sync: false
+      - key: WEB_CONCURRENCY
+        value: "2"
+databases:
+  - name: svaara-db
+    plan: basic-256mb
+    databaseName: svaara
+    postgresMajorVersion: "16"

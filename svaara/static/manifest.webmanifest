@@ -1,0 +1,13 @@
+{
+  "name": "Svaara voice check",
+  "short_name": "Svaara",
+  "start_url": "/screen",
+  "display": "standalone",
+  "background_color": "#fbf9f5",
+  "theme_color": "#0e6b62",
+  "icons": [
+    {"src": "/static/img/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/static/img/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "/static/img/icon.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}

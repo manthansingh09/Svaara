@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=8.0
+httpx>=0.27
+# reference implementation used only to validate the DSP in tests (GPL; not shipped)
+praat-parselmouth>=0.4.4

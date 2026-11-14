@@ -1,0 +1,170 @@
+{
+  "model_version": "1.0.0",
+  "n_recordings": 2400,
+  "n_train": 1800,
+  "n_test": 600,
+  "accept_rate": 0.38,
+  "model": {
+    "accuracy": 0.9516666666666667,
+    "auc": 0.9874905678173929
+  },
+  "rules_baseline": {
+    "accuracy": 0.9383333333333334
+  },
+  "feature_importance": {
+    "duration_s": 0.1032,
+    "level_db": 0.3628,
+    "dynamic_range_db": 0.0573,
+    "clip_ratio": 0.1798,
+    "voiced_fraction": 0.1781,
+    "is_vowel": 0.1188
+  },
+  "note": "Synthetic recordings labelled by the server quality gate; not clinical data.",
+  "coreml_vs_sklearn_max_abs_diff": 1.1102230246251565e-16,
+  "examples": [
+    {
+      "features": {
+        "duration_s": 6.913375,
+        "level_db": -10.323599865538093,
+        "dynamic_range_db": 41.84006031255802,
+        "clip_ratio": 0.0,
+        "voiced_fraction": 0.6656976744186046,
+        "is_vowel": 0.0
+      },
+      "sklearn_p_accept": 0.983379,
+      "server_status": "good"
+    },
+    {
+      "features": {
+        "duration_s": 1.9099375,
+        "level_db": -27.0600082894323,
+        "dynamic_range_db": 46.37416115750868,
+        "clip_ratio": 0.0,
+        "voiced_fraction": 0.28342245989304815,
+        "is_vowel": 0.0
+      },
+      "sklearn_p_accept": 0.000866,
+      "server_status": "reject"
+    },
+    {
+      "features": {
+        "duration_s": 3.5834375,
+        "level_db": -33.50119869125191,
+        "dynamic_range_db": 33.335895529047725,
+        "clip_ratio": 0.0,
+        "voiced_fraction": 0.5943661971830986,
+        "is_vowel": 1.0
+      },
+      "sklearn_p_accept": 0.946267,
+      "server_status": "good"
+    },
+    {
+      "features": {
+        "duration_s": 4.7785625,
+        "level_db": -62.591736975762636,
+        "dynamic_range_db": 36.33078266621832,
+        "clip_ratio": 0.0,
+        "voiced_fraction": 0.6181434599156118,
+        "is_vowel": 0.0
+      },
+      "sklearn_p_accept": 0.00126,
+      "server_status": "reject"
+    },
+    {
+      "features": {
+        "duration_s": 10.2844375,
+        "level_db": -36.93752386922546,
+        "dynamic_range_db": 46.820030989316635,
+        "clip_ratio": 0.0,
+        "voiced_fraction": 0.6409756097560976,
+        "is_vowel": 0.0
+      },
+      "sklearn_p_accept": 0.981308,
+      "server_status": "good"
+    },
+    {
+      "features": {
+        "duration_s": 8.075375,
+        "level_db": -3.0522839445086225,
+        "dynamic_range_db": 13.187991232332386,
+        "clip_ratio": 0.07255854991254276,
+        "voiced_fraction": 0.5310945273631841,
+        "is_vowel": 1.0
+      },
+      "sklearn_p_accept": 0.099133,
+      "server_status": "reject"
+    },
+    {
+      "features": {
+        "duration_s": 3.058125,
+        "level_db": -21.17804181964106,
+        "dynamic_range_db": 5.0727566218643965,
+        "clip_ratio": 0.0,
+        "voiced_fraction": 0.7350993377483444,
+        "is_vowel": 0.0
+      },
+      "sklearn_p_accept": 0.023594,
+      "server_status": "reject"
+    },
+    {
+      "features": {
+        "duration_s": 3.457875,
+        "level_db": -38.42824615898747,
+        "dynamic_range_db": 9.54664783815361,
+        "clip_ratio": 0.0,
+        "voiced_fraction": 0.6578947368421053,
+        "is_vowel": 1.0
+      },
+      "sklearn_p_accept": 0.933502,
+      "server_status": "warn"
+    },
+    {
+      "features": {
+        "duration_s": 4.925125,
+        "level_db": -32.14464540071624,
+        "dynamic_range_db": 2.115175926170764,
+        "clip_ratio": 0.0,
+        "voiced_fraction": 0.0,
+        "is_vowel": 1.0
+      },
+      "sklearn_p_accept": 0.049097,
+      "server_status": "reject"
+    },
+    {
+      "features": {
+        "duration_s": 29.8135625,
+        "level_db": -39.36629531034551,
+        "dynamic_range_db": 16.054157746068334,
+        "clip_ratio": 0.0,
+        "voiced_fraction": 0.8727333781061115,
+        "is_vowel": 0.0
+      },
+      "sklearn_p_accept": 0.980331,
+      "server_status": "warn"
+    },
+    {
+      "features": {
+        "duration_s": 5.08575,
+        "level_db": -69.8010633525462,
+        "dynamic_range_db": 30.18008942502101,
+        "clip_ratio": 0.0,
+        "voiced_fraction": 0.7405940594059406,
+        "is_vowel": 0.0
+      },
+      "sklearn_p_accept": 0.00126,
+      "server_status": "reject"
+    },
+    {
+      "features": {
+        "duration_s": 7.58575,
+        "level_db": -25.96568084300758,
+        "dynamic_range_db": 14.469143353020595,
+        "clip_ratio": 0.0,
+        "voiced_fraction": 0.8596026490066225,
+        "is_vowel": 1.0
+      },
+      "sklearn_p_accept": 0.986609,
+      "server_status": "warn"
+    }
+  ]
+}
